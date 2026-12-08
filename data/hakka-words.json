@@ -1,0 +1,18 @@
+[
+  {"hanzi":"你好","romanization":"待核對：請填入在地讀音","english":"Hello","mandarinPinyin":"nǐ hǎo","zhuyin":"ㄋㄧˇ ㄏㄠˇ","category":"問候","dialect":"四縣腔（示範）","system":"臺灣客語拼音（待核對）","verification":"待核對"},
+  {"hanzi":"多謝","romanization":"待核對：請填入在地讀音","english":"Thank you","mandarinPinyin":"duō xiè","zhuyin":"ㄉㄨㄛ ㄒㄧㄝˋ","category":"問候","dialect":"四縣腔（示範）","system":"臺灣客語拼音（待核對）","verification":"待核對"},
+  {"hanzi":"食飯","romanization":"待核對：請填入在地讀音","english":"Eat a meal","mandarinPinyin":"shí fàn","zhuyin":"ㄕˊ ㄈㄢˋ","category":"日常","dialect":"海陸腔（示範）","system":"臺灣客語拼音（待核對）","verification":"待核對"},
+  {"hanzi":"茶","romanization":"待核對：請填入在地讀音","english":"Tea","mandarinPinyin":"chá","zhuyin":"ㄔㄚˊ","category":"飲食","dialect":"四縣腔（示範）","system":"臺灣客語拼音（待核對）","verification":"待核對"},
+  {"hanzi":"山歌","romanization":"待核對：請填入在地讀音","english":"Mountain song","mandarinPinyin":"shān gē","zhuyin":"ㄕㄢ ㄍㄜ","category":"文化","dialect":"大埔腔（示範）","system":"臺灣客語拼音（待核對）","verification":"待核對"},
+  {"hanzi":"屋下","romanization":"待核對：請填入在地讀音","english":"Home; indoors","mandarinPinyin":"wū xià","zhuyin":"ㄨ ㄒㄧㄚˋ","category":"日常","dialect":"四縣腔（示範）","system":"臺灣客語拼音（待核對）","verification":"待核對"},
+  {"hanzi":"日頭","romanization":"待核對：請填入在地讀音","english":"Sun","mandarinPinyin":"rì tóu","zhuyin":"ㄖˋ ㄊㄡˊ","category":"自然","dialect":"海陸腔（示範）","system":"臺灣客語拼音（待核對）","verification":"待核對"},
+  {"hanzi":"月光","romanization":"待核對：請填入在地讀音","english":"Moonlight","mandarinPinyin":"yuè guāng","zhuyin":"ㄩㄝˋ ㄍㄨㄤ","category":"自然","dialect":"四縣腔（示範）","system":"臺灣客語拼音（待核對）","verification":"待核對"},
+  {"hanzi":"細人仔","romanization":"待核對：請填入在地讀音","english":"Child","mandarinPinyin":"xì rén zǎi","zhuyin":"ㄒㄧˋ ㄖㄣˊ ㄗㄞˇ","category":"人物","dialect":"饒平腔（示範）","system":"臺灣客語拼音（待核對）","verification":"待核對"},
+  {"hanzi":"阿婆","romanization":"待核對：請填入在地讀音","english":"Grandmother","mandarinPinyin":"ā pó","zhuyin":"ㄚ ㄆㄛˊ","category":"人物","dialect":"四縣腔（示範）","system":"臺灣客語拼音（待核對）","verification":"待核對"},
+  {"hanzi":"歡喜","romanization":"待核對：請填入在地讀音","english":"Happy; glad","mandarinPinyin":"huān xǐ","zhuyin":"ㄏㄨㄢ ㄒㄧˇ","category":"情感","dialect":"詔安腔（示範）","system":"臺灣客語拼音（待核對）","verification":"待核對"},
+  {"hanzi":"好食","romanization":"待核對：請填入在地讀音","english":"Delicious","mandarinPinyin":"hǎo shí","zhuyin":"ㄏㄠˇ ㄕˊ","category":"飲食","dialect":"四縣腔（示範）","system":"臺灣客語拼音（待核對）","verification":"待核對"},
+  {"hanzi":"朋友","romanization":"待核對：請填入在地讀音","english":"Friend","mandarinPinyin":"péng yǒu","zhuyin":"ㄆㄥˊ ㄧㄡˇ","category":"人物","dialect":"海陸腔（示範）","system":"臺灣客語拼音（待核對）","verification":"待核對"},
+  {"hanzi":"天光","romanization":"待核對：請填入在地讀音","english":"Daybreak; dawn","mandarinPinyin":"tiān guāng","zhuyin":"ㄊㄧㄢ ㄍㄨㄤ","category":"自然","dialect":"大埔腔（示範）","system":"臺灣客語拼音（待核對）","verification":"待核對"},
+  {"hanzi":"𠊎","romanization":"待核對：請填入在地讀音","english":"I; me (Hakka first-person pronoun)","mandarinPinyin":"ái (Hakka; no standard Mandarin equivalent)","zhuyin":"（客語字，無常用國語注音）","category":"代詞","dialect":"四縣腔（示範）","system":"臺灣客語拼音（待核對）","verification":"待核對"},
+  {"hanzi":"惜","romanization":"待核對：請填入在地讀音","english":"To cherish; to love","mandarinPinyin":"xí","zhuyin":"ㄒㄧˊ","category":"情感","dialect":"海陸腔（示範）","system":"臺灣客語拼音（待核對）","verification":"待核對"}
+]
